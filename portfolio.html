@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio — Game Accessibility Testing &amp; Advising | JDG Productions</title>
+<meta name="description" content="Joe D Green of JDG Productions offers game and app accessibility testing and design-stage advising — a blind gamer who ships his own games: FAMA, Fatal Count, Under Oath, and Aura Meetings.">
+<style>
+  :root { --green: #0b7a55; --green-dark: #075c40; --ink: #191919; --paper: #ffffff; --wash: #eef7f3; --gold: #b8860b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: var(--paper); line-height: 1.6; }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+  a { color: var(--green-dark); }
+  a:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+  .skip { position: absolute; left: -9999px; top: 0; background: var(--ink); color: #fff; padding: 0.6rem 1rem; }
+  .skip:focus { left: 0.5rem; top: 0.5rem; }
+  header { text-align: center; padding: 2rem 0 1rem; }
+  header img { max-width: 420px; width: 100%; height: auto; }
+  .tagline { font-size: 1.25rem; font-weight: 600; color: var(--green-dark); margin: 0.75rem 0 0; }
+  nav { border-top: 2px solid var(--green); border-bottom: 2px solid var(--green); margin: 1.5rem 0; }
+  nav ul { list-style: none; margin: 0; padding: 0.6rem 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: center; }
+  nav a { font-weight: 600; text-decoration: none; }
+  nav a:hover { text-decoration: underline; }
+  h1 { font-size: 2rem; line-height: 1.25; margin: 1.5rem 0 0.5rem; }
+  h2 { font-size: 1.5rem; color: var(--green-dark); margin: 2.25rem 0 0.5rem; }
+  h3 { font-size: 1.15rem; margin: 0.25rem 0; }
+  .card { background: var(--wash); border-left: 5px solid var(--green); padding: 1rem 1.25rem; margin: 1rem 0; }
+  .badge { display: inline-block; background: var(--green); color: #fff; font-weight: 700; padding: 0.15rem 0.6rem; border-radius: 999px; font-size: 0.9rem; }
+  .badge.dev { background: var(--gold); }
+  .story { font-size: 1.2rem; line-height: 1.55; }
+  .work { display: grid; grid-template-columns: 1fr; gap: 1rem; margin: 1rem 0; }
+  @media (min-width: 40rem) { .work { grid-template-columns: 1fr 1fr; } }
+  .proj { background: var(--wash); border-top: 5px solid var(--green); padding: 1rem 1.25rem; }
+  .proj img { max-height: 72px; max-width: 100%; height: auto; display: block; margin-bottom: 0.5rem; }
+  .wordmark { font-size: 1.45rem; font-weight: 800; letter-spacing: 0.04em; color: var(--green-dark); margin-bottom: 0.25rem; }
+  .wordmark.stone { color: #3a3a3a; }
+  .wordmark.stone span { color: var(--gold); }
+  footer { border-top: 2px solid var(--green); margin-top: 3rem; padding-top: 1rem; font-size: 0.95rem; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="wrap">
+  <header>
+    <img src="logo.png" alt="JDG Productions logo: the letters J, D and G joined together in emerald green, with a soundwave running through the middle of the letters.">
+    <p class="tagline">I build it. I test it. I tell you what actually worked.</p>
+  </header>
+
+  <nav aria-label="Site sections">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#offers">What Joe offers</a></li>
+      <li><a href="#work">The work</a></li>
+      <li><a href="#why">Why him</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="main">
+    <h1>Game accessibility testing &amp; advising</h1>
+    <p class="story">Galaga in the arcades. Halo and Mortal Kombat on an Xbox at home — played as a partially sighted kid, with sight in one eye. Totally blind today, <strong>Joe D Green</strong> builds the games he can no longer buy. This page is his portfolio — and his offer to help your game be one he could play.</p>
+
+    <h2 id="offers">What Joe offers</h2>
+    <div class="card">
+      <h3>Accessibility testing — games and apps</h3>
+      <p>Full screen-reader passes (VoiceOver on iPhone and Mac, JAWS on Windows): focus order, control labeling, menu architecture, and gameplay readability by ear. You get a written report of what a blind player will actually hit — in the order they'll hit it — not a checklist generated from the outside.</p>
+    </div>
+    <div class="card">
+      <h3>Advising — at design stage, where it matters</h3>
+      <p>Input-scheme design (gestures, buttons, motion — and how a player switches between them), spatial-audio direction, announcement and in-game voice design, and pre-release sign-off. These are the rulings Joe makes on his own titles, applied to yours, while there's still time to build them in instead of bolting them on.</p>
+    </div>
+    <div class="card">
+      <h3>Blind-gamer reviews</h3>
+      <p>Honest by-ear verdicts on released games: what a blind player can actually play, and where the wall is.</p>
+    </div>
+
+    <h2 id="work">The work</h2>
+    <div class="work">
+      <div class="proj">
+        <img src="https://aura.joedgreen.com/logo.png" alt="Aura Meetings logo">
+        <h3>Aura Meetings</h3>
+        <p><span class="badge">Live — App Store</span></p>
+        <p>His own accessible, audio-first meeting service: meetings a blind host can run from start to finish. <a href="https://aura.joedgreen.com">Visit Aura</a></p>
+      </div>
+      <div class="proj">
+        <img src="https://famagame.com/logo.png" alt="FAMA logo: the Marquee — FAMA in gold letters on deep verde green, styled like a theatre marquee">
+        <h3>FAMA</h3>
+        <p><span class="badge">In TestFlight</span></p>
+        <p>A persistent city game where blind and sighted players share one map — San Verde, where everybody arrives broke and unknown. Native iPhone and Mac builds, validated by Apple. <a href="https://famagame.com">Visit FAMA</a></p>
+      </div>
+      <div class="proj">
+        <p class="wordmark stone">FATAL <span>COUNT</span></p>
+        <h3>Fatal Count</h3>
+        <p><span class="badge dev">In development</span></p>
+        <p>A story-driven duel fighting game built around true spatial audio — the same game for blind and sighted players, settled by ear as much as by eye.</p>
+      </div>
+      <div class="proj">
+        <p class="wordmark">UNDER OATH</p>
+        <h3>Under Oath</h3>
+        <p><span class="badge">Live — playing now</span></p>
+        <p>A play-by-email audio mystery: one case, a train full of liars, and a verdict the players reach together. <a href="https://underoathmystery.com">Visit Under Oath</a></p>
+      </div>
+      <div class="proj">
+        <img src="https://backandforthradio.com/logo.png" alt="Back and Forth Radio logo">
+        <h3>Back &amp; Forth Radio</h3>
+        <p><span class="badge">Launching Jan 4, 2027</span></p>
+        <p>A full Live365 station — a 3,200-song library, live guests, and presenter software built to a blind host's specification. <a href="https://backandforthradio.com">Visit the station</a></p>
+      </div>
+      <div class="proj">
+        <p class="wordmark">ACCESS GRANTED</p>
+        <h3>Access Granted</h3>
+        <p><span class="badge">Podcast — live</span></p>
+        <p>His podcast of first-hand assistive-technology verdicts: he builds it, he tests it, he tells you what actually worked. <a href="access-granted.html">Hear Access Granted</a></p>
+      </div>
+    </div>
+
+    <h2 id="why">Why him</h2>
+    <p>Joe has played games from both sides of blindness — and he doesn't just test products, he <em>directs</em> them. Every control scheme, sound, and menu in his own games survived his hands and ears before it shipped. When Joe says a blind player can't get past your second screen, it isn't a theory. He got stuck there, the way your players will.</p>
+
+    <h2 id="contact">Contact</h2>
+    <div class="card">
+      <p><strong>Joe D. Green, JDG Productions</strong><br>
+      Email: <a href="mailto:joe@joegreen.me">joe@joegreen.me</a><br>
+      Rates and availability on request.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 JDG Productions — Joe D Green. Access Granted is a JDG Productions podcast.</p>
+    <p>This site is built to be fully usable with a screen reader. If you find a barrier, please <a href="mailto:joe@joegreen.me">tell us</a>.</p>
+  </footer>
+</div>
+</body>
+</html>
